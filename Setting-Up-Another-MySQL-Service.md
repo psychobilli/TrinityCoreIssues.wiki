@@ -34,6 +34,7 @@ mysql --port=3307 --host=127.0.0.1 --user=root --password [ if you have password
 
 An outstanding bug may block MySQL Workbench.  The error reads: 
 >Table 'performance_schema.session_variables' doesn't exist.
+
 This can be fixed using command prompt.  Be sure to update the port number or ip appropriately:
 mysql --port=3307 --host=127.0.0.1 --user=root --password 
 mysql> set @@global.show_compatibility_56=ON;
