@@ -27,7 +27,7 @@ Mysqlpath\mysql\bin\mysqld --install mysqld1 --defaults-file="yourPath\xyz\my1.i
 Mysqlpath\mysql\bin\mysqld --install mysqld2 --defaults-file="yourPath\xyz\my2.ini"
 Mysqlpath\mysql\bin\mysqld --install mysqld3 --defaults-file="yourPath\xyz\my3.ini"
 
-9. Start your respective service ie mysqld1,mysqld2,mysqld3 [these are all different instances of mysql].
+9. Start your respective service ie mysqld1,mysqld2,mysqld3 [these are all different instances of mysql].  
 10. Login to individual mysql server using following command
 mysql --port=3307 --host=127.0.0.1 --user=root [change your port name]
 mysql --port=3307 --host=127.0.0.1 --user=root --password [ if you have password for root ] 
