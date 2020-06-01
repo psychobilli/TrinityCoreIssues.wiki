@@ -1,4 +1,5 @@
 TC 434
+
 git clone https://gitlab.com/trinitycore/TrinityCore_434.git TrinityCore434
 
 cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity434 -DTOOLS=0
