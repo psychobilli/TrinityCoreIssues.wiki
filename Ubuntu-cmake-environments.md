@@ -1,4 +1,11 @@
+TC 434
+git clone https://gitlab.com/trinitycore/TrinityCore_434.git TrinityCore434
+
+cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity434 -DTOOLS=0
+
+
 TC Cata
+
 git clone https://github.com/The-Cataclysm-Preservation-Project/TrinityCore.git TrinityCoreCata
 
 cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity_cata -DTOOLS=0
