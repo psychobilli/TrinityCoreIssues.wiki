@@ -16,3 +16,13 @@ TC Cata
 git clone https://github.com/The-Cataclysm-Preservation-Project/TrinityCore.git TrinityCoreCata
 
 cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity_cata -DTOOLS=0
+
+
+Mangos Three
+in ./MangosThree
+
+git clone https://github.com/mangosthree/server.git --recursive --depth 1
+
+git clone https://github.com/mangosthree/database.git --recursive --depth 1
+
+cmake ../server -DCMAKE_INSTALL_PREFIX=/home/trinity/mangosthree434
