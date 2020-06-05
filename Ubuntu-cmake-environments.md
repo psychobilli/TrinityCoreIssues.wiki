@@ -19,7 +19,7 @@ cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity_cata -DTOOLS=0
 
 
 Mangos Three
-in ./MangosThree
+in ./MangosThree  --stropts.h error
 
 git clone https://github.com/mangosthree/server.git --recursive --depth 1
 
