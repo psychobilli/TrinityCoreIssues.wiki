@@ -1,3 +1,9 @@
+TC 335
+
+git clone https://github.com/psychobilli/TrinityCore.git TrinityCore
+
+cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity335 -DTOOLS=0
+
 TC Mod
 
 git clone https://github.com/psychobilli/TrinityCore.git TrinityCoreMod
