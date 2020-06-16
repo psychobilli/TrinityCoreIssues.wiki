@@ -1,1 +1,1 @@
-Welcome to the TrinityCoreIssues wiki!
+Dev Blog
