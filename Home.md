@@ -1,1 +1,1 @@
-Dev Blog
+This wiki contains information to keep around.
