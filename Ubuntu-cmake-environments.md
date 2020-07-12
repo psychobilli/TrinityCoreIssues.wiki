@@ -19,7 +19,7 @@ cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity434 -DTOOLS=0
 
 TC Cata
 
-git clone https://github.com/The-Cataclysm-Preservation-Project/TrinityCore.git TrinityCoreCata
+git clone https://github.com/shinobizukin/TrinityCore.git TrinityCoreCata
 
 cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity_cata -DTOOLS=0
 
