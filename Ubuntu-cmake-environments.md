@@ -21,7 +21,14 @@ TC Cata
 
 git clone https://github.com/shinobizukin/TrinityCore.git TrinityCoreCata
 
-cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity_cata -DTOOLS=0
+cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity434_cata -DTOOLS=0
+
+
+TC Cata Mod
+
+git clone https://github.com/shinobizukin/TrinityCore.git TrinityCoreCataMod
+
+cmake ../ -DCMAKE_INSTALL_PREFIX=/home/trinity/trinity434_cata_mod -DTOOLS=0
 
 
 Mangos Three
