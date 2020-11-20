@@ -40,8 +40,7 @@ git clone https://github.com/mangosthree/database.git --recursive --depth 1
 
 cmake ../server -DCMAKE_INSTALL_PREFIX=/home/trinity/mangosthree434
 
-When updating Trinity Core, it will probably be necessary to delete the servers, then delete the build directory in the respective repository.  
-> rm -rf [serverdir]/bin
+When updating Trinity Core, it will probably be necessary to delete the build directory in the respective repository.
 
 > rm -rf [repodir]/build
 
