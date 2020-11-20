@@ -45,8 +45,6 @@ When updating Trinity Core, it will probably be necessary to delete the servers,
 
 > rm -rf [repodir]/build
 
-This page is useful for manually installing boost.  [https://onethinglab.com/2019/01/30/how-to-install-latest-boost-library-on-ubuntu/](https://onethinglab.com/2019/01/30/how-to-install-latest-boost-library-on-ubuntu/)
-
 > cd build
 
 The enter the cmake command listed above for the correct repo followed by the following command.
@@ -57,6 +55,8 @@ Small updates usually only require the final command, but large updates typicall
 If running into errors during builds when all dependencies are correct and up to date, try running through all the steps again.
 
 This link is useful for updating boost: [https://stackoverflow.com/questions/8430332/uninstall-boost-and-install-another-version](https://stackoverflow.com/questions/8430332/uninstall-boost-and-install-another-version)
+
+This page is useful for manually installing boost.  [https://onethinglab.com/2019/01/30/how-to-install-latest-boost-library-on-ubuntu/](https://onethinglab.com/2019/01/30/how-to-install-latest-boost-library-on-ubuntu/)
 
 A command to find boost.
 >whereis boost
